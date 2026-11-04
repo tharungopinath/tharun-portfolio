@@ -60,7 +60,7 @@ export default function Hero({ onOpenResume }) {
 
         <div className="stats-grid reveal">
           <div className="stat-cell">
-            <div className="stat-val" data-target="93" data-suffix="%">0%</div>
+            <div className="stat-val" data-target="89" data-suffix="%">0%</div>
             <div className="stat-lbl">major average</div>
           </div>
           <div className="stat-cell">
@@ -78,9 +78,10 @@ export default function Hero({ onOpenResume }) {
         </div>
 
         <p className="hero-bio reveal">
-          CS Honours Co-op student at <strong>University of Windsor</strong>. I build clean,
-          performant software - from real-time AI dashboards to Chrome extensions with real
-          users. Dean&apos;s Honor Roll, Presidential Scholarship, AWS certified.
+          CS Honours Co-op student at <strong>University of Windsor</strong>, currently an IT
+          Analyst Co-op at <strong>Entegrus</strong>. I build clean, performant software, from
+          data pipelines and real-time AI dashboards to Chrome extensions with real users.
+          Dean&apos;s Honor Roll, Presidential Scholarship, AWS certified.
         </p>
 
         <div className="btn-row reveal">

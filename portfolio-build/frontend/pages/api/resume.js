@@ -8,7 +8,7 @@ const fallbackData = {
   name: "Tharunkaarthik Gopinath",
   tagline: "CS Student · Full-Stack Developer · Competitive Programmer",
   about:
-    "I'm a Computer Science Honours Co-op student at the University of Windsor with a 93% major average. I enjoy building clean, performant software — from real-time AI dashboards to Chrome extensions. I'm passionate about algorithms, open-source tooling, and writing code that actually ships.",
+    "I'm a Computer Science Honours Co-op student at the University of Windsor with an 89% major average, currently working as an IT Analyst Co-op at Entegrus. I enjoy building clean, performant software, from data pipelines and real-time AI dashboards to Chrome extensions. I'm passionate about algorithms, open-source tooling, and writing code that actually ships.",
   contact: {
     phone: "226-739-6523",
     email: "gopinatt@uwindsor.ca",
@@ -17,10 +17,10 @@ const fallbackData = {
   },
   skills: {
     Languages: ["Python", "Java", "JavaScript (ES6+)", "C", "SQL"],
-    Frameworks: ["FastAPI", "Next.js", "React", "HTML/CSS", "Swing"],
-    Databases: ["PostgreSQL", "SQLite"],
-    Tools: ["Git", "Docker", "Linux"],
-    Concepts: ["Data Structures & Algorithms", "REST APIs", "OOP"],
+    Frameworks: ["FastAPI", "React", "Next.js", "JavaFX", "Quill.js", "WebSockets", "Apache POI", "pandas", "NumPy", "HTML/CSS", "Swing"],
+    Databases: ["PostgreSQL", "SQL Server", "Azure SQL", "SQLite"],
+    Tools: ["Git", "Linux", "Azure", "AWS", "Microsoft Graph", "OAuth 2.0", "Maven", "Jira", "Windows Server", "Docker"],
+    Concepts: ["Data Structures & Algorithms", "REST APIs", "SSE", "OOP"],
   },
   education: [
     {
@@ -28,38 +28,41 @@ const fallbackData = {
       institution: "University of Windsor",
       location: "Windsor, Ontario",
       period: "Sep 2024 – Sep 2028",
-      gpa: "93% Major Average",
-      awards: ["Dean's Honor Roll", "Presidential Level Entrance Scholarship"],
+      gpa: "89% Major Average",
+      awards: ["Dean's Honor Roll", "Presidential Level Entrance Scholarship", "First-Year CS Representative"],
     },
   ],
   projects: [
     {
       name: "DocuBridge",
-      tech: ["Java", "JavaFX", "Quill.js", "WebSocket", "Azure SQL", "Azure Translator"],
+      tech: ["Java", "JavaFX", "Quill.js", "WebSockets", "Apache POI", "Azure SQL", "Azure Translator"],
       date: "Mar 2026",
       github: "https://github.com/KoleoshoNifemi/DocuBridge-",
       description:
-        "Collaborative desktop word processor with live in-editor translation across 5 languages, real-time multi-user editing over WebSocket, and Azure SQL persistence. Built in JavaFX with a Quill.js rich text editor.",
+        "Collaborative desktop word processor with live six-language translation, real-time multi-user editing over WebSockets, and Azure SQL persistence. Built in JavaFX with an embedded Quill.js rich text editor.",
       highlights: [
-        "Embedded Quill.js rich text editor in a JavaFX WebView, bridging Java and JavaScript for formatting and clipboard operations",
-        "Integrated live in-editor translation across 5 languages via Azure Cognitive Services Translator v3, preserving rich text through a dual-delta sync architecture",
-        "Engineered real-time multi-user editing over WebSocket using Quill's delta protocol with ~80ms sync latency and cross-network support via ngrok",
-        "Azure SQL Server for cloud-backed auth (BCrypt + JDBC prepared statements) and per-user document storage",
+        "Embedded Quill.js in a JavaFX WebView, bridging Java and JavaScript for rich-text editing, clipboard integration, and .docx export via Apache POI",
+        "Engineered real-time multi-user editing over WebSockets with delta-based synchronization (~80ms latency), live cursors, user presence, and cross-network collaboration",
+        "Integrated Azure Translator for live six-language translation, preserving formatting through delta-aware text batching and source-content restoration",
+        "Implemented Azure SQL-backed authentication and document persistence using BCrypt, JDBC prepared statements, per-user storage, and automatic saving",
       ],
       group: true,
     },
     {
       name: "Model Router AI",
-      tech: ["Python", "FastAPI", "JavaScript", "HTML/CSS"],
+      tech: ["Python", "FastAPI", "React", "JavaScript", "SSE"],
       date: "Feb 2026",
-      github: "https://github.com/tharunkaarthik/model-router-ai",
+      github: "https://github.com/nandth/model-router-ai",
+      live: "https://model-router-ai-five.vercel.app/",
       description:
-        "Real-time LLM routing dashboard visualizing routing decisions, confidence scores, latency, and escalation state with SSE streaming.",
+        "Real-time LLM routing dashboard with SSE streaming, visualizing prompt complexity, model selection, confidence, latency, and escalation decisions across a three-tier, heuristic-based routing system.",
       highlights: [
-        "Derived client-side metrics from backend API responses to calculate routing efficiency and tier distribution",
-        "Implemented Server-Sent Events streaming to render token-by-token model responses with live metadata",
-        "Integrated multiple API modes (standard, streaming, analysis-only) with consistent UX across async flows",
+        "Developed an interactive LLM orchestration dashboard surfacing prompt complexity, model selection, confidence, and escalation decisions",
+        "Implemented token-by-token response streaming via Server-Sent Events (SSE), rendering live routing metadata and latency metrics alongside model outputs",
+        "Derived routing-efficiency metrics and model-tier distributions from structured FastAPI responses to analyze cost-quality tradeoffs",
+        "Integrated standard, streaming, and analysis-only REST endpoints with responsive loading, error, and retry states",
       ],
+      group: true,
     },
     {
       name: "Emplates Chrome Extension",
@@ -90,15 +93,28 @@ const fallbackData = {
   ],
   experience: [
     {
+      role: "IT Analyst Co-op, Software Engineering",
+      organization: "Entegrus",
+      location: "Chatham, Ontario",
+      period: "Sep 2026 – Dec 2026",
+      current: true,
+      highlights: [
+        "Engineered and deployed an unattended Python telecom expense pipeline using Microsoft Graph, Entra ID, Exchange RBAC, and SMTP; automated billing-cycle matching, duplicate safeguards, financial reconciliation, and secure report distribution",
+        "Contributed to a Python/SQL Server ETL platform supporting ~70,000 utility meters and over 4.5 billion historical readings, extending Honeywell ingestion through source-data mapping, schema normalization, filtering, and validation",
+        "Enhanced Entegrus's customer-facing AI search by tuning crawler and content-ingestion configurations, testing new pages and document extraction, and evaluating retrieval relevance and generated answers",
+        "Built a Genesys Cloud conversational AI outage-reporting workflow using NLU intents, AI-powered slots, speech-recognition tuning, and structured address extraction; integrated OAuth 2.0 and Microsoft Graph email notifications",
+        "Resolved 200+ enterprise IT tickets spanning system issues, network troubleshooting, and phishing and suspicious-activity investigations; supported organization-wide workshops on AI-assisted workflows",
+      ],
+    },
+    {
       role: "Teaching Assistant",
       organization: "University of Windsor CS Department (COMP-2650)",
       location: "Windsor, Ontario",
-      period: "Sep 2025 – Present",
-      current: true,
+      period: "Sep 2025 – Apr 2026",
+      current: false,
       highlights: [
-        "Led labs covering Boolean algebra, circuit minimization, and sequential logic",
-        "Assisted 100+ students with synchronous vs asynchronous circuits and RTL",
-        "Evaluated assignments for logical correctness and CPU architectural reasoning",
+        "Led digital logic and computer architecture labs for 100+ students, teaching Boolean algebra, sequential circuits, finite-state machines, register-transfer logic, and CPU fundamentals",
+        "Evaluated circuit designs and technical assignments, guiding students through logic optimization, state-transition analysis, and debugging of combinational and sequential systems",
       ],
     },
     {

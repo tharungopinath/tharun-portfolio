@@ -1,5 +1,10 @@
-const PROFICIENT = ['Python', 'Java', 'JavaScript', 'C', 'SQL', 'HTML/CSS', 'Git', 'Chrome API', 'Linux', 'OOP', 'DSA'];
-const LEARNING   = ['React', 'Next.js', 'FastAPI', 'PostgreSQL', 'Docker'];
+const PROFICIENT = [
+  'Python', 'Java', 'JavaScript', 'C', 'SQL', 'HTML/CSS',
+  'FastAPI', 'React', 'JavaFX', 'Quill.js', 'WebSockets', 'Apache POI', 'pandas', 'NumPy', 'REST APIs', 'SSE',
+  'Git', 'Linux', 'PostgreSQL', 'SQL Server', 'Azure', 'Microsoft Graph', 'OAuth 2.0', 'Maven', 'Jira', 'AWS', 'Windows Server',
+  'Chrome API', 'OOP', 'DSA',
+];
+const LEARNING   = ['Next.js', 'Docker'];
 
 export default function Skills() {
   return (

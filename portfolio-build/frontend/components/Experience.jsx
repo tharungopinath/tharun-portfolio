@@ -1,14 +1,25 @@
 const EXPERIENCE = [
   {
-    role: 'Teaching Assistant',
+    role: 'IT Analyst Co-op · Software Engineering',
     badge: true,
+    org: 'Entegrus · Chatham, Ontario',
+    bullets: [
+      'Engineered and deployed an unattended Python telecom expense pipeline using Microsoft Graph, Entra ID, Exchange RBAC, and SMTP, automating billing-cycle matching, reconciliation, and secure report distribution',
+      'Contributed to a Python/SQL Server ETL platform supporting ~70,000 utility meters and 4.5B+ historical readings, extending Honeywell ingestion with source-data mapping, schema normalization, and validation',
+      'Enhanced the customer-facing AI search by tuning crawler and content-ingestion configurations and evaluating retrieval relevance and generated answers',
+      'Built a Genesys Cloud conversational AI outage-reporting workflow with NLU intents, AI-powered slots, speech-recognition tuning, OAuth 2.0, and Microsoft Graph email notifications',
+      'Resolved 200+ enterprise IT tickets across system issues, network troubleshooting, and phishing investigations; supported organization-wide workshops on AI-assisted workflows',
+    ],
+    period: ['Sep 2026', 'Dec 2026'],
+  },
+  {
+    role: 'Teaching Assistant',
     org: 'University of Windsor · COMP-2650',
     bullets: [
-      'Led labs on Boolean algebra, circuit minimization, and sequential logic',
-      'Assisted 100+ students with synchronous vs asynchronous circuits',
-      'Evaluated assignments for logical correctness and circuit optimization',
+      'Led digital logic and computer architecture labs for 100+ students on Boolean algebra, sequential circuits, finite-state machines, and register-transfer logic',
+      'Evaluated circuit designs and assignments, guiding students through logic optimization, state-transition analysis, and debugging',
     ],
-    period: ['Sep 2025', 'Present'],
+    period: ['Sep 2025', 'Apr 2026'],
   },
   {
     role: 'First-Year Representative & Board Member',
@@ -23,7 +34,7 @@ const EXPERIENCE = [
     role: 'B.Sc. Computer Science, Honours Co-op',
     org: 'University of Windsor',
     bullets: [
-      '93% Major Average · Dean\'s Honor Roll',
+      '89% Major Average · Dean\'s Honor Roll',
       'Presidential Level Entrance Scholarship',
       'AWS Certified Cloud Practitioner',
     ],
