@@ -2,7 +2,7 @@ const resumeData = {
   name: "Tharunkaarthik Gopinath",
   tagline: "CS Student · Full-Stack Developer · Competitive Programmer",
   about:
-    "I'm a Computer Science Honours Co-op student at the University of Windsor with an 89% major average, currently working as an IT Analyst Co-op at Entegrus. I enjoy building clean, performant software, from data pipelines and real-time AI dashboards to Chrome extensions. I'm passionate about algorithms, open-source tooling, and writing code that actually ships.",
+    "I'm a Computer Science Honours Co-op student with a Minor in Mathematics at the University of Windsor, with an 89% major average, currently working as an IT Analyst Co-op at Entegrus. I enjoy building clean, performant software, from data pipelines and real-time AI dashboards to Chrome extensions. I'm passionate about algorithms, open-source tooling, and writing code that actually ships.",
   contact: {
     phone: "226-739-6523",
     email: "gopinatt@uwindsor.ca",
@@ -19,6 +19,7 @@ const resumeData = {
   education: [
     {
       degree: "Bachelor of Computer Science, Honours Co-op",
+      minor: "Mathematics",
       institution: "University of Windsor",
       location: "Windsor, Ontario",
       period: "Sep 2024 – Sep 2028",
@@ -37,13 +38,13 @@ const resumeData = {
       highlights: [
         "Embedded Quill.js in a JavaFX WebView, bridging Java and JavaScript for rich-text editing, clipboard integration, and .docx export via Apache POI",
         "Engineered real-time multi-user editing over WebSockets with delta-based synchronization (~80ms latency), live cursors, user presence, and cross-network collaboration",
-        "Integrated Azure Translator for live six-language translation, preserving formatting through delta-aware text batching and source-content restoration",
-        "Implemented Azure SQL-backed authentication and document persistence using BCrypt, JDBC prepared statements, per-user storage, and automatic saving",
+        "Integrated Azure Translator for translating six languages live, preserving formatting through delta-aware text batching and source restoration",
+        "Secured document storage with Azure SQL-backed authentication, BCrypt password hashing, and JDBC prepared statements, so each user's documents persist across sessions, stay private to their account, and save automatically",
       ],
       group: true,
     },
     {
-      name: "Model Router AI",
+      name: "AI Model Router",
       tech: ["Python", "FastAPI", "React", "JavaScript", "SSE"],
       date: "Feb 2026",
       github: "https://github.com/nandth/model-router-ai",
@@ -51,10 +52,10 @@ const resumeData = {
       description:
         "Real-time LLM routing dashboard with SSE streaming, visualizing prompt complexity, model selection, confidence, latency, and escalation decisions across a three-tier, heuristic-based routing system.",
       highlights: [
-        "Developed an interactive LLM orchestration dashboard surfacing prompt complexity, model selection, confidence, and escalation decisions",
+        "Built an interactive LLM orchestration dashboard for a three-tier, heuristic-based routing system that scores prompts 0-100 and escalates to a stronger model when confidence falls below 0.75, surfacing each routing decision",
         "Implemented token-by-token response streaming via Server-Sent Events (SSE), rendering live routing metadata and latency metrics alongside model outputs",
-        "Derived routing-efficiency metrics and model-tier distributions from structured FastAPI responses to analyze cost-quality tradeoffs",
-        "Integrated standard, streaming, and analysis-only REST endpoints with responsive loading, error, and retry states",
+        "Derived routing-efficiency metrics and model-tier distributions from structured FastAPI responses to quantify cost-quality tradeoffs in model selection",
+        "Integrated three REST endpoints (standard, streaming, and analysis-only) with responsive loading, error, and retry states for asynchronous model execution",
       ],
       group: true,
     },
@@ -93,8 +94,8 @@ const resumeData = {
       period: "Sep 2026 – Dec 2026",
       current: true,
       highlights: [
-        "Engineered and deployed an unattended Python telecom expense pipeline using Microsoft Graph, Entra ID, Exchange RBAC, and SMTP; automated billing-cycle matching, duplicate safeguards, financial reconciliation, and secure report distribution",
-        "Contributed to a Python/SQL Server ETL platform supporting ~70,000 utility meters and over 4.5 billion historical readings, extending Honeywell ingestion through source-data mapping, schema normalization, filtering, and validation",
+        "Engineered and deployed an unattended Python telecom expense pipeline using Microsoft Graph, Entra ID, Exchange RBAC, and SMTP; runs 3 times monthly, automating billing-cycle matching, reconciliation, and report delivery to save 2-3 hours of manual work per month",
+        "Extended a Python/SQL Server ETL platform supporting ~70,000 utility meters and over 4.5 billion historical readings by adding Honeywell meter-reading ingestion through source-data mapping, schema normalization, filtering, and validation",
         "Enhanced Entegrus's customer-facing AI search by tuning crawler and content-ingestion configurations, testing new pages and document extraction, and evaluating retrieval relevance and generated answers",
         "Built a Genesys Cloud conversational AI outage-reporting workflow using NLU intents, AI-powered slots, speech-recognition tuning, and structured address extraction; integrated OAuth 2.0 and Microsoft Graph email notifications",
         "Resolved 200+ enterprise IT tickets spanning system issues, network troubleshooting, and phishing and suspicious-activity investigations; supported organization-wide workshops on AI-assisted workflows",
@@ -102,7 +103,7 @@ const resumeData = {
     },
     {
       role: "Teaching Assistant",
-      organization: "University of Windsor CS Department (COMP-2650)",
+      organization: "University of Windsor CS Department (COMP-2650, COMP-1000)",
       location: "Windsor, Ontario",
       period: "Sep 2025 – Apr 2026",
       current: false,
@@ -129,22 +130,23 @@ const resumeData = {
       result: "2nd Place at University of Windsor",
       date: "Nov 2024",
       description:
-        "Led a 3-member team solving complex, timed algorithmic challenges in Python. Secured 2nd Place among UWindsor teams in the 2024 ICPC East Central NA qualifiers and advanced to Regionals.",
+        "Led a 3-member team solving complex, timed algorithmic challenges in Python. Secured 2nd Place among 27 UWindsor teams in the 2024 ICPC East Central NA qualifiers and advanced to Regionals.",
     },
     {
       name: "American Computer Science League",
       result: "National Finalist — Top 20%",
       date: "Aug 2022 – May 2024",
       description:
-        "Competed in 4 national-level contests covering number systems, logic circuits, and data structures. Qualified for the National All-Stars round by ranking in the top 20% of competitors nationwide.",
+        "Competed in 4 national-level contests covering number systems, logic circuits, and data structures. Qualified for the National All-Stars round as a finalist by ranking in the top 20% on the ACSL CS Programming contest of competitors nationwide.",
     },
   ],
   certifications: [
     {
       name: "AWS Certified Cloud Practitioner",
       issuer: "Amazon Web Services",
+      date: "Aug 2025",
       description:
-        "Foundational knowledge in Cloud Architecture and Scalable Infrastructure",
+        "Earned the AWS Certified Cloud Practitioner certification, covering cloud concepts, security and compliance, core AWS services, and pricing.",
     },
   ],
 };

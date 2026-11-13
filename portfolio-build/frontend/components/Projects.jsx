@@ -8,8 +8,8 @@ const PROJECTS = [
     highlights: [
       'Embedded Quill.js in a JavaFX WebView, bridging Java and JavaScript for rich-text editing, clipboard integration, and .docx export via Apache POI',
       'Engineered real-time multi-user editing over WebSockets with delta-based synchronization (~80ms latency), live cursors, user presence, and cross-network collaboration',
-      'Integrated Azure Translator for live six-language translation, preserving formatting through delta-aware text batching and source-content restoration',
-      'Implemented Azure SQL-backed authentication and document persistence using BCrypt, JDBC prepared statements, per-user storage, and automatic saving',
+      'Integrated Azure Translator for translating six languages live, preserving formatting through delta-aware text batching and source restoration',
+      'Secured document storage with Azure SQL-backed authentication, BCrypt password hashing, and JDBC prepared statements, so each user\'s documents persist across sessions, stay private to their account, and save automatically',
     ],
     tags: [
       { label: 'Java', accent: true },
@@ -25,13 +25,13 @@ const PROJECTS = [
   },
   {
     num: '02',
-    name: 'Model Router AI',
+    name: 'AI Model Router',
     desc: 'Real-time LLM routing dashboard with SSE streaming. Visualizes prompt complexity, model selection, confidence, latency, and escalation decisions across a three-tier, heuristic-based routing system.',
     highlights: [
-      'Developed an interactive LLM orchestration dashboard surfacing prompt complexity, model selection, confidence, and escalation decisions',
+      'Built an interactive LLM orchestration dashboard for a three-tier, heuristic-based routing system that scores prompts 0-100 and escalates to a stronger model when confidence falls below 0.75, surfacing each routing decision',
       'Implemented token-by-token response streaming via Server-Sent Events (SSE), rendering live routing metadata and latency metrics alongside model outputs',
-      'Derived routing-efficiency metrics and model-tier distributions from structured FastAPI responses to analyze cost-quality tradeoffs',
-      'Integrated standard, streaming, and analysis-only REST endpoints with responsive loading, error, and retry states',
+      'Derived routing-efficiency metrics and model-tier distributions from structured FastAPI responses to quantify cost-quality tradeoffs in model selection',
+      'Integrated three REST endpoints (standard, streaming, and analysis-only) with responsive loading, error, and retry states for asynchronous model execution',
     ],
     tags: [
       { label: 'Python', accent: true },

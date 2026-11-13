@@ -159,7 +159,7 @@ export default function Home() {
     <>
       <Head>
         <title>Tharunkaarthik Gopinath</title>
-        <meta name="description" content="CS Honours Co-op student at University of Windsor. Building clean, performant software." />
+        <meta name="description" content="CS Honours Co-op student with a Minor in Mathematics at University of Windsor. Building clean, performant software." />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" href="/favicon.ico" />
       </Head>

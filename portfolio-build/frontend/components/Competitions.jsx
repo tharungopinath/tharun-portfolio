@@ -3,13 +3,13 @@ const COMPETITIONS = [
     name: 'ICPC East Central NA - Regional Competitor',
     date: 'Nov 2024',
     result: '✦ 2nd Place at University of Windsor',
-    desc: 'Led a 3-member team solving timed algorithmic challenges in Python. Secured 2nd among UWindsor teams in the 2024 qualifiers and advanced to Regionals.',
+    desc: 'Led a 3-member team solving timed algorithmic challenges in Python. Placed 2nd among 27 UWindsor teams in the 2024 qualifiers and advanced to Regionals.',
   },
   {
     name: 'American Computer Science League',
     date: 'Aug 2022 - May 2024',
     result: '✦ National Finalist - Top 20%',
-    desc: 'Competed in 4 national-level contests on number systems, logic circuits, and data structures. Qualified for the National All-Stars round.',
+    desc: 'Competed in 4 national-level contests on number systems, logic circuits, and data structures. Ranked in the top 20% nationwide on the ACSL CS Programming contest, qualifying for the National All-Stars round as a finalist.',
   },
 ];
 

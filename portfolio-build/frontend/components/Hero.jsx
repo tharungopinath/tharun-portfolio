@@ -78,8 +78,8 @@ export default function Hero({ onOpenResume }) {
         </div>
 
         <p className="hero-bio reveal">
-          CS Honours Co-op student at <strong>University of Windsor</strong>, currently an IT
-          Analyst Co-op at <strong>Entegrus</strong>. I build clean, performant software, from
+          CS Honours Co-op student with a Minor in Mathematics at <strong>University of
+          Windsor</strong>, currently an IT Analyst Co-op at <strong>Entegrus</strong>. I build clean, performant software, from
           data pipelines and real-time AI dashboards to Chrome extensions with real users.
           Dean&apos;s Honor Roll, Presidential Scholarship, AWS certified.
         </p>
