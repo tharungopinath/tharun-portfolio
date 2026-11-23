@@ -94,7 +94,8 @@ const resumeData = {
       period: "Sep 2026 – Dec 2026",
       current: true,
       highlights: [
-        "Engineered and deployed an unattended Python telecom expense pipeline using Microsoft Graph, Entra ID, Exchange RBAC, and SMTP; runs 3 times monthly, automating billing-cycle matching, reconciliation, and report delivery to save 2-3 hours of manual work per month",
+        "Engineered and deployed an unattended Python telecom expense pipeline integrating Microsoft Graph, Entra ID, Exchange RBAC, and SMTP; automated ZIP/CSV ingestion, billing-cycle validation, financial reconciliation, and report delivery, saving 2-3 hours monthly",
+        "Helped architect an on-premises AI platform across dual NVIDIA DGX Spark nodes, running distributed LLM inference with vLLM and integrating LiteLLM, Open WebUI, containerized agent tooling, and Entra ID for a 15-user enterprise pilot",
         "Extended a Python/SQL Server ETL platform supporting ~70,000 utility meters and over 4.5 billion historical readings by adding Honeywell meter-reading ingestion through source-data mapping, schema normalization, filtering, and validation",
         "Enhanced Entegrus's customer-facing AI search by tuning crawler and content-ingestion configurations, testing new pages and document extraction, and evaluating retrieval relevance and generated answers",
         "Built a Genesys Cloud conversational AI outage-reporting workflow using NLU intents, AI-powered slots, speech-recognition tuning, and structured address extraction; integrated OAuth 2.0 and Microsoft Graph email notifications",

@@ -238,7 +238,9 @@ section:last-child { border-bottom: none; }
 @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
 .modal {
   background: var(--modal-bg); border: 1px solid var(--border);
-  border-radius: 10px; width: min(820px, 92vw); height: 88vh;
+  border-radius: 10px; height: 92vh;
+  /* Scale with screen height (letter-page shape) so the PDF grows on big monitors */
+  width: min(92vw, calc((92vh - 57px) * 0.8));
   display: flex; flex-direction: column; overflow: hidden;
   animation: slideUp .25s ease;
 }

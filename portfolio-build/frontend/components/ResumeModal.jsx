@@ -14,7 +14,7 @@ export default function ResumeModal({ open, onClose }) {
             <button className="modal-close" onClick={onClose}>✕</button>
           </div>
         </div>
-        <iframe src="/resume.pdf" title="Resume" />
+        <iframe src="/resume.pdf#view=FitH" title="Resume" />
       </div>
     </div>
   );
